@@ -1,11 +1,16 @@
 body{
     background-color:#1e1e2e;
 }
-
+a{
+    color:#f5c2e7;
+    text-decoration:none;
+}
+<!-- apperance for navbar -->
 .navbar{
     color:#cdd6f4;
     display:flex;
     justify-content:space-around;
+
     background-color:#313244;
     border-radius:10px;
 }
