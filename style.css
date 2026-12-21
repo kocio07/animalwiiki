@@ -4,10 +4,7 @@ body{
 
 /* hyperlinks style */
 
-a{
-    color:#f5c2e7;
-    text-decoration:none;
-}
+
 
 /* apperance for navbar */
 
@@ -15,11 +12,19 @@ a{
     gap:12px;
     color:#cdd6f4;
     display:flex;
-    justify-content:space-around;
     padding:10px;
     margin:10px;
     background-color:#313244;
     border-radius:10px;
+}
+
+/* hyperlinks appearance in navbar */
+
+.navbar a{
+    flex: 1;
+    color:#f5c2e7;
+    text-decoration:none;
+    padding: 12px 18px;
 }
 
 
@@ -30,8 +35,7 @@ a{
     border-radius:10px;
     background-color:#45475a;
     padding:10px;
-    padding-right:100px;
-    padding-left:100px;
+    text-align:center;
 }
 
 /* style for animal buttons hover */
