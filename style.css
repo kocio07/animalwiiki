@@ -1,9 +1,11 @@
-.body{
-    background-color:#1e1e2e
-
+body{
+    background-color:#1e1e2e;
 }
 
 .navbar{
+    color:#cdd6f4;
     display:flex;
-    justify-content:space-around
+    justify-content:space-around;
+    background-color:#313244;
+    border-radius:10px;
 }
