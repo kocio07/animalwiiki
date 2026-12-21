@@ -1,10 +1,14 @@
 body{
     background-color:#1e1e2e;
 }
+
+/* hyperlinks style */
+
 a{
     color:#f5c2e7;
     text-decoration:none;
 }
+
 /* apperance for navbar */
 
 .navbar{
@@ -16,6 +20,8 @@ a{
     background-color:#313244;
     border-radius:10px;
 }
+
+/* animal buttons style */
 
 .fox ,.wolf, .cat{
     border-radius:10px;
