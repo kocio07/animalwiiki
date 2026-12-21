@@ -5,7 +5,8 @@ a{
     color:#f5c2e7;
     text-decoration:none;
 }
-<!-- apperance for navbar -->
+/* apperance for navbar */
+
 .navbar{
     color:#cdd6f4;
     display:flex;
