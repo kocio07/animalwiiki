@@ -11,7 +11,16 @@ a{
     color:#cdd6f4;
     display:flex;
     justify-content:space-around;
-
+    padding:10px;
+    margin:10px;
     background-color:#313244;
     border-radius:10px;
+}
+
+.fox ,.wolf, .cat{
+    border-radius:10px;
+    background-color:#45475a;
+    padding:10px;
+    padding-right:100px;
+    padding-left:100px;
 }
