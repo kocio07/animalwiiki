@@ -12,6 +12,7 @@ a{
 /* apperance for navbar */
 
 .navbar{
+    gap:12px;
     color:#cdd6f4;
     display:flex;
     justify-content:space-around;
@@ -21,12 +22,30 @@ a{
     border-radius:10px;
 }
 
+
 /* animal buttons style */
 
 .fox ,.wolf, .cat{
+    
     border-radius:10px;
     background-color:#45475a;
     padding:10px;
     padding-right:100px;
     padding-left:100px;
+}
+
+/* style for animal buttons hover */
+
+.fox:hover, .cat:hover, .wolf:hover{
+    background-color:#585b70;
+    transform: translateY(-1px);
+
+}
+
+/* style for animal buttons active */
+
+.fox:active, .cat:active, .wolf:active{
+    background-color:#6c7086;
+    transform: translateY(0);
+
 }
