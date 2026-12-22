@@ -22,7 +22,7 @@ body{
 
 .navbar a{
     flex: 1;
-    color:#f5c2e7;
+    color:#cba6f7;
     text-decoration:none;
     padding: 12px 18px;
 }
@@ -84,11 +84,25 @@ body{
     min-height: 150px;
     background-color:#45475a;
     border-radius: 10px;
-    
     color: #cdd6f4;
+}
 
+/* style only for cat intro */
 
+.catintro{
+    color: #b4befe;
+}
 
+/* style only for fox intro */
+
+.foxintro{
+    color: #89b4fa;
+}
+
+/* style only for wolf intro */
+
+.wolfintro{
+    color: #74c7ec;
 }
 
 
