@@ -53,16 +53,34 @@ body{
 
 }
 
-/*style for intros to cat,fox and wolf */
+/*style for grids fro intros to cat,fox and wolf */
 
 .wiersz{
+    min-height: 150px;
     display: flex;
     align-items: center; 
     gap: 16px;
-    margin: 12px 18px;
+    margin: 16px 18px;
     padding: 10px;
     background-color:#45475a;
     border-radius: 10px;
+
+}
+
+.wiersz.prawo{
+    flex-direction: row-reverse;
+}
+
+.wiersz img{
+    border-radius:10px;
+    flex-shrink: 0;
+
+}
+
+/* style for intros to cat,fox and wolf*/
+
+.catintro, .foxintro, .wolfintro{
+    background-color:#45475a;
 
 }
 
