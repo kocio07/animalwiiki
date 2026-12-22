@@ -55,12 +55,14 @@ body{
 
 /*style for intros to cat,fox and wolf */
 
-.catd, .foxd, .wolfd{
-    width: min(100% - 20px, 1000px);
-    text-align:center;
-    margin: 12px auto;
+.wiersz{
+    display: flex;
+    align-items: center; 
+    gap: 16px;
+    margin: 12px 18px;
+    padding: 10px;
     background-color:#45475a;
-    border-radius:10px;
+    border-radius: 10px;
 
 }
 
