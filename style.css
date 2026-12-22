@@ -57,10 +57,11 @@ body{
 /*style for intros to cat,fox and wolf */
 
 .catd, .foxd, .wolfd{
-    margin: 50px;
-    width: 100px;
-    height: 50px;
+    width: min(100% - 20px, 1000px);
+    text-align:center;
+    margin: 12px auto;
     background-color:#45475a;
+    border-radius:10px;
 
 }
 
