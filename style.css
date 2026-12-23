@@ -2,9 +2,14 @@ body{
     background-color:#1e1e2e;
 }
 
-/* hyperlinks style */
+/* style for header */
 
-
+.header{
+    text-align: center;
+    color: #cdd6f4;
+    margin: 50px;
+    margin-bottom: 50px;
+}
 
 /* apperance for navbar */
 
