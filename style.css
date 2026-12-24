@@ -118,4 +118,11 @@ body{
     color: #74c7ec;
 }
 
+/* style for moreinfo button */
+
+.moreinfo{
+    background-color:#585b70;
+    justify-content:right;
+}
+
 
