@@ -5,7 +5,7 @@ body{
     max-width: 900px;
     margin: 0 auto;
     padding: 0 16px;
-    
+
 
 }
 
@@ -65,7 +65,7 @@ body{
 
 }
 
-/*style for grids fro intros to cat,fox and wolf */
+/*style for grids for intros to cat,fox and wolf */
 
 .wiersz{
     display: flex;
@@ -91,7 +91,7 @@ body{
 .catintro, .foxintro, .wolfintro{
     display: flex;
     align-items: center;
-    justify-content: center;
+    justify-content: left;
     flex: 1;
     min-height: 150px;
     background-color:#45475a;
@@ -109,6 +109,7 @@ body{
 
 .foxintro{
     color: #89b4fa;
+    justify-content:right;
 }
 
 /* style only for wolf intro */
