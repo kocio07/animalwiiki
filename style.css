@@ -72,12 +72,14 @@ body{
     align-items: center; 
     gap: 16px;
     margin: 16px 18px;
+    
 
 
 }
 
 .wiersz.prawo{
     flex-direction: row-reverse;
+    
 }
 
 .wiersz img{
@@ -112,7 +114,6 @@ body{
 
 .foxintro{
     color: #89b4fa;
-    justify-content:right;
 }
 
 /* style only for wolf intro */
