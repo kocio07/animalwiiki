@@ -143,7 +143,17 @@ body{
 
 /* ----- style pod podstrony (używają --accent) ----- */
 
+
+.wikidiv{
+    display: flex;
+    gap:20px;
+    align-items: stretch;
+    margin: 20px 10px;
+    
+}
+
 .wikitop{
+    flex: 2;
     display: flex;
     gap: 15px;
     align-items: flex-start;
@@ -153,4 +163,13 @@ body{
     color: var(--accent);
     padding: 10px;
 
+}
+
+.data{
+    background-color: #45475a;
+    border-radius: 10px;
+    color: var(--accent);
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
 }
