@@ -91,12 +91,15 @@ body{
 .catintro, .foxintro, .wolfintro{
     display: flex;
     align-items: center;
-    justify-content: left;
+    justify-content: space-between;
     flex: 1;
     min-height: 150px;
     background-color:#45475a;
     border-radius: 10px;
     color: #cdd6f4;
+    padding: 20px 28px;
+    gap: 16px;  
+
 }
 
 /* style only for cat intro */
@@ -122,7 +125,19 @@ body{
 
 .moreinfo{
     background-color:#585b70;
-    justify-content:right;
+    color:#cdd6f4;
+    text-decoration:none;
+    padding: 10px 18px;
+    border-radius: 10px;
+    border: 1px solid #6c7086;
+    white-space: nowrap;
+    flex-shrink: 0;
+    transition: 0.15s ease;
+}
+
+.moreinfo:hover{
+    background-color:#585b70;
+    transform: translateY(-1px);
 }
 
 
