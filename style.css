@@ -178,5 +178,5 @@ body{
     display: flex;
     flex-direction: column;
     gap: 10px;
-    border: solid 1px var(--accent);
+    border: solid 2px var(--accent);
 }
