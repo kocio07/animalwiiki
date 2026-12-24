@@ -143,33 +143,40 @@ body{
 
 /* ----- style pod podstrony (używają --accent) ----- */
 
-
-.wikidiv{
+.wikidiv {
     display: flex;
-    gap:20px;
+    gap: 20px;
     align-items: stretch;
+    min-height: 350px;
     margin: 20px 10px;
-    
 }
 
-.wikitop{
-    flex: 2;
-    display: flex;
-    gap: 15px;
-    align-items: flex-start;
-    margin: 55px 10px 25px;
-    background-color: #45475a;
-    border-radius: 10px;
-    color: var(--accent);
-    padding: 10px;
-
-}
-
-.data{
-    background-color: #45475a;
-    border-radius: 10px;
-    color: var(--accent);
-    padding: 10px;
+.wikitop {
+    flex: 1;
     display: flex;
     flex-direction: column;
+    gap: 10px;
+    background-color: #45475a;
+    border-radius: 10px;
+    color: var(--accent);
+    padding: 20px;
+}
+
+.wikitop h1,
+.wikitop p,
+.data h1,
+.data p {
+    margin: 0;
+}
+
+.data {
+    flex: 0 0 280px;
+    background-color: #45475a;
+    border-radius: 10px;
+    color: var(--accent);
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    border: solid 1px var(--accent);
 }
