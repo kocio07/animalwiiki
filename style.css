@@ -141,4 +141,16 @@ body{
     transform: translateY(-1px);
 }
 
-/* ===== style pod podstrony (używają --accent) ===== */
+/* ----- style pod podstrony (używają --accent) ----- */
+
+.wikitop{
+    display: flex;
+    gap: 15px;
+    align-items: flex-start;
+    margin: 55px 10px 25px;
+    background-color: #45475a;
+    border-radius: 10px;
+    color: var(--accent);
+    padding: 10px;
+
+}
