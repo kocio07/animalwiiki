@@ -14,14 +14,16 @@ const tabsData = {
 };
 
 const buttons = document.querySelectorAll(".tab-btn");
-const panel = document.querySelector(".tabcontent");
+const panel = document.getElementById("tabcontent");
 
 buttons.forEach((btn) => {
-    btn.addEveneListener("click",() => {
+    btn.addEventListener("click", () => {
+        const item = tabsData[btn.dataset.tab];
+        if (!item || !panel) return;
+
         buttons.forEach((b) => b.classList.remove("active"));
         btn.classList.add("active");
 
-        const item = tabsData[btn.dataset.tab];
         panel.innerHTML = `<h3>${item.title}</h3><p>${item.text}</p>`;
     });
 });
