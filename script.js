@@ -24,7 +24,16 @@ const tabsData = {
     },
     myth: {
         title: "Mythology and beliefs",
-        content: `<p>cos tam pozniej dam no idopieca 67676767 (placeholder)</p>`
+        content: `
+            <h4>Ancient Egypt</h4>
+            <p> 
+                In ancient Egypt cats were respected as predators of the home because they hunted snakes and rodents.
+                The goddess <a href="https://en.wikipedia.org/wiki/Bastet"><b>Bastet</b></a> was often shown as women with cat's head
+                and represented home fertility, and protection, while the lioness
+                goddess <a href="https://en.wikipedia.org/wiki/Sekhmet"><b>Sekhmet</b>
+                symbolized war and healing.
+        
+        `
     },
     games: {
         title: "Games and entertainment",
