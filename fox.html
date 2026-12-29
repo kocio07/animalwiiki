@@ -5,6 +5,91 @@
         <link rel="stylesheet" href="style.css">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
     </head>
-    <body>
+    <body class="theme-fox">
+        <!DOCTYPE html>
+<html>
+    <head> 
+        <title>Cat - Smol wiki</title>
+        <link rel="stylesheet" href="style.css">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    </head>
+    <body class="theme-cat">
+        <nav class="navbar">
+            <a href="cat.html" class="cat">cat</a>
+            <a href="fox.html" class="fox">fox</a>
+            <a href="wolf.html" class="wolf">wolf</a>
+            <a href="index.html" class="cat">home</a>
+        </nav>
+        <div class="wikidiv">
+            <!-- description -->
+
+            <div class="wikitop">
+                <h1>Cat (Felis catus)</h1>
+                <p>Domestic cats are small, agile carnivores that balance strong independece with 
+                    specific social habits. Most of their day is spent sleeping, but when awake they are
+                    active hunters, using their sharp senses to stalk and capture prey.
+                </p>
+                <p>
+                    Cats communicate by means of meows, purrs, trills, hisses and growls
+                    as well as body language. 
+                </p>
+                <p>
+                    In everday life cats heavily rely on marking their terriotory with scent and subtle ear or 
+                    tail signals. When they live with poeple they add vocal cues like chirps, trills and meows 
+                    to ask for something ex. food, attention or opened door.
+                </p>
+            </div>
+
+
+            <!-- table with data-->
+
+            <div class="data">
+                <img  height="150"width="250" src="images/kitty.jpg" alt="kitty">
+                <p><b>some data:</b></p>
+                <ul>
+                    <li>Family: Felidae</li>
+                    <li>Height: 23-25cm</li>
+                    <li>Weight: 3,6-4,5kg</li>
+                    <li>Body lenght: ~46 cm</li>
+                    <li>Lifespan: 12-18 yrs</li>
+                    <li>Diet: carnivores</li>
+                    <li>Sleep: 12-16hrs a day (jelous again)</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- categories-->
+
+        <div class="tabszone">
+             <div class="tabsbar">
+                <button type="button" class="tab-btn active" data-tab="pop">Pop culture and art</button> <!--section for movies,series,painting,poetry etc.-->
+                <button type="button" class="tab-btn" data-tab="myth">Mythology and beliefs</button>    <!--section for mythology, tales, stories etc.-->
+                <button type="button" class="tab-btn" data-tab="games">Games and entertainment</button>         <!--section for gamesetc.-->
+             </div>
+
+            <!--content for tabs-->
+
+            <div class="tab-panel" id="tabcontent" role="tabpanel">
+                <h3>Popkultura i sztuka</h3>
+                <p>przykladowy text cos tam idopieca67676</p>
+            </div>
+
+
+        
+        
+        </div>
+
+        <!--hover card-->
+        
+        <div id="hover-card" class="hover-card" aria-hidden="true">
+            <img id="hover-card-img" src="" alt="" referrerpolicy="no-referrer">
+            <div id="hover-card-caption"></div>
+        </div>
+
+
+
+        <script src="script.js"></script>
+    </body>
+</html>
     </body>
 </html>

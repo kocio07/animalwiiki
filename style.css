@@ -231,37 +231,39 @@ body{
 /* style for hover card */
 
 
-.hover-card{
+.hover-card {
     position: fixed;
     left: 0;
     top: 0;
-    width: 240px;
+    width: auto;
+    min-width: 180px;
+    max-width: 340px;
     background-color: #1e1e2e;
     border: 2px solid var(--accent);
     border-radius: 10px;
     padding: 8px;
-    box-shadow: 0 14px 35px rgba(0,0,0,0.6);
+    box-shadow: 0 14px 35px rgba(0, 0, 0, 0.6);
     pointer-events: none;
     z-index: 9999;
 
     opacity: 0;
     visibility: hidden;
-    transition: opacity 0.14s ease, transform 0.14s ease, visibility 0.14s ease;
-
-
+    transition: opacity 0.14s ease, visibility 0.14s ease;
 }
 
-.hover-card.is-visible{
+.hover-card.is-visible {
     opacity: 1;
     visibility: visible;
 }
 
-
 .hover-card img {
     display: block;
-    width: 100%;
-    height: 150px;
-    object-fit: cover;
+    max-width: 100%;
+    max-height: 260px;
+    width: auto;
+    height: auto;
+    margin: 0 auto;
+    object-fit: contain;
     border-radius: 8px;
     background-color: #313244;
 }
