@@ -218,3 +218,9 @@ body{
     border-color: var(--accent);
     color: var(--accent);
 }
+
+#tabcontent a{
+    color:#94e2d5;
+    text-decoration: none;
+    
+}
