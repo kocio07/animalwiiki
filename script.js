@@ -51,7 +51,15 @@ const tabsData = {
     },
     games: {
         title: "Games and entertainment",
-        content: `<p>cos tam pozniej dam no idopieca 67676767 (placeholder)</p>`
+        content: `
+            <h4>Video games</h4>
+            <p>
+                Cats appear in video games both as main characters and loyal companions. In <a href="https://store.steampowered.com/app/1332010/Stray/" target="_blank" rel="noopener noreferrer" data-preview="https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1332010/71daca1910d664d31240b9623a495e0c0828807f/header.jpg?t=1785424330" data-caption="Stray"><b>Stray</b></a>
+                the player controls a stray cat navigating a neon lit cyberpunk city full of robots.
+                In the <a href="https://store.steampowered.com/app/1809540/Nine_Sols/" target="_blank" rel="noopener noreferrer" data-preview="https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1809540/header.jpg?t=1782464830" data-caption="Nine Sols"><b>Nine sols</b></a> you play as Yi in wolrd inspired by
+                Taoism and cyberpunk ( this game is peak, trust )
+            </p>
+        `
     }
 };
 
