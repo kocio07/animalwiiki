@@ -1,7 +1,14 @@
 const tabsData = {
     pop: {
         title: "Pop culture and art",
-        text: "cos tam pozniej dam no idopieca 67676767 (placeholder)"
+        content: `
+            <h4> Movies, series and animation </h4>
+            <ul>
+                <li><a href="https://en.wikipedia.org/wiki/Garfield">Garfield</a></li>
+                <li><a href="https://en.wikipedia.org/wiki/Tom_and_Jerry">Tom and Jerry</a></li>
+                <li><a href="https://en.wikipedia.org/wiki/Puss_in_Boots_(2011_film)">Puss in Boots</a></li>
+
+
     },
     myth: {
         title: "Mythology and beliefs",
