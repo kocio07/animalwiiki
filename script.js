@@ -4,21 +4,21 @@ const tabsData = {
         content: `
             <h4>Movies, series and animation</h4>
             <ul>
-                <li><a href="https://en.wikipedia.org/wiki/Garfield" target="_blank">Garfield</a></li>
-                <li><a href="https://en.wikipedia.org/wiki/Tom_and_Jerry" target="_blank">Tom and Jerry</a></li>
-                <li><a href="https://en.wikipedia.org/wiki/Puss_in_Boots_(2011_film)" target="_blank">Puss in Boots</a></li>
+                <li><a href="https://en.wikipedia.org/wiki/Garfield" target="_blank" rel="noopener noreferrer" data-preview="https://thumb.wikimedia.org/wikipedia/en/thumb/4/46/Garfieldand_friends.png/250px-Garfieldand_friends.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail" data-caption="Garfield">Garfield</a></li>
+                <li><a href="https://en.wikipedia.org/wiki/Tom_and_Jerry" target="_blank" rel="noopener noreferrer" data-preview="https://thumb.wikimedia.org/wikipedia/en/thumb/6/6e/Titlecard_T%26J.jpeg/250px-Titlecard_T%26J.jpeg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail" data-caption="Tom and Jerry">Tom and Jerry</a></li>
+                <li><a href="https://en.wikipedia.org/wiki/Puss_in_Boots_(2011_animated_feature_film)" target="_blank" rel="noopener noreferrer" data-preview="https://thumb.wikimedia.org/wikipedia/en/thumb/2/2a/Puss_in_Boots_%282011_animated_feature_film%29.jpg/250px-Puss_in_Boots_%282011_animated_feature_film%29.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail" data-caption="Puss in Boots">Puss in Boots</a></li>
             </ul>
             <h4>Anime and manga</h4>
             <ul>
-                <li><a href="https://ghibli.fandom.com/wiki/Jiji" target="_blank">Jiji</a></li>
-                <li><a href="https://sailormoon.fandom.com/wiki/Luna_(anime)" target="_blank">Luna</a></li>
-                <li><a href="https://fairytail.fandom.com/wiki/Happy" target="_blank">Happy</a></li>
+                <li><a href="https://ghibli.fandom.com/wiki/Jiji" target="_blank" rel="noopener noreferrer" data-preview="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fmedia.giphy.com%2Fmedia%2F9SVdZvlJYzTdS%2Fgiphy.gif&f=1&nofb=1&ipt=a29d2781a8264f37c80e16423ac912be8df0eac71aa5d2d888c98aa07ca62235&ipo=images" data-caption="Jiji">Jiji</a></li>
+                <li><a href="https://sailormoon.fandom.com/wiki/Luna_(anime)" target="_blank" rel="noopener noreferrer" data-preview="https://static.wikia.nocookie.net/sailormoon/images/0/0f/Luna_cat_ong_cute_uwu_kawaii.png/revision/latest?cb=20210212192005" data-caption="Luna">Luna</a></li>
+                <li><a href="https://fairytail.fandom.com/wiki/Happy" target="_blank" rel="noopener noreferrer" data-preview="https://static.wikia.nocookie.net/fairytail/images/4/41/Happy_proposal.png/revision/latest/scale-to-width-down/268?cb=20190204191609" data-caption="Happy">Happy</a></li>
             </ul>
             <h4>Art</h4>
             <ul>
-                <li><a href="https://fr.wikipedia.org/wiki/Tourn%C3%A9e_du_Chat_noir" target="_blank">Théophile Alexandre Steinlen - Tournée du Chat Noir (1896)</a></li>
-                <li><a href="https://www.artchive.com/artwork/the-contented-mascot-louis-wain/" target="_blank">Louis Wain - The Contented Mascot</a></li>
-                <li><a href="https://www.artchive.com/artwork/the-king-of-cats-balthus-1935/" target="_blank">Balthus – The King of Cats (1935)</a></li>
+                <li><a href="https://fr.wikipedia.org/wiki/Tourn%C3%A9e_du_Chat_noir" target="_blank" rel="noopener noreferrer" data-preview="https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Th%C3%A9ophile-Alexandre_Steinlen_-_Tourn%C3%A9e_du_Chat_Noir_de_Rodolphe_Salis_%28Tour_of_Rodolphe_Salis%27_Chat_Noir%29_-_Google_Art_Project.jpg/330px-Th%C3%A9ophile-Alexandre_Steinlen_-_Tourn%C3%A9e_du_Chat_Noir_de_Rodolphe_Salis_%28Tour_of_Rodolphe_Salis%27_Chat_Noir%29_-_Google_Art_Project.jpg?utm_source=fr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail" data-caption="Tournée du Chat Noir (1896)">Théophile Alexandre Steinlen - Tournée du Chat Noir (1896)</a></li>
+                <li><a href="https://www.artchive.com/artwork/the-contented-mascot-louis-wain/" target="_blank" rel="noopener noreferrer" data-preview="https://www.artchive.com/wp-content/uploads/2024/08/the-contented-mascot-louis-wain.jpg" data-caption="The Contented Mascot">Louis Wain - The Contented Mascot</a></li>
+                <li><a href="https://www.artchive.com/artwork/the-king-of-cats-balthus-1935/" target="_blank" rel="noopener noreferrer" data-preview="https://www.artchive.com/wp-content/uploads/2024/08/The-King-of-Cats-Balthus-1935-.jpg" data-caption="The King of Cats (1935)">Balthus – The King of Cats (1935)</a></li>
             </ul>
         `
     },
@@ -35,14 +35,118 @@ const tabsData = {
 const buttons = document.querySelectorAll(".tab-btn");
 const panel = document.getElementById("tabcontent");
 
+const hoverCard = document.getElementById("hover-card");
+const hoverImg = document.getElementById("hover-card-img");
+const hoverCaption = document.getElementById("hover-card-caption");
+
+let activeLink = null;
+let lastMouse = { x: 0, y: 0 };
+
+function hideHoverCard() {
+    activeLink = null;
+    if (!hoverCard) return;
+    hoverCard.classList.remove("is-visible");
+}
+
+function positionHoverCard(clientX, clientY) {
+    if (!hoverCard) return;
+    const pad = 16;
+    const rect = hoverCard.getBoundingClientRect();
+    const width = rect.width || 240;
+    const height = rect.height || 210;
+
+    let x = clientX + pad;
+    let y = clientY + pad;
+
+    if (x + width > window.innerWidth - pad) {
+        x = clientX - width - pad;
+    }
+    if (y + height > window.innerHeight - pad) {
+        y = clientY - height - pad;
+    }
+
+    x = Math.max(pad, x);
+    y = Math.max(pad, y);
+
+    hoverCard.style.transform = `translate3d(${x}px, ${y}px, 0)`;
+}
+
+function showHoverCard(link, clientX, clientY) {
+    const src = link.dataset.preview;
+    if (!src || !hoverCard || !hoverImg) return;
+
+    activeLink = link;
+    hoverImg.alt = link.textContent.trim();
+    if (hoverCaption) {
+        hoverCaption.textContent = link.dataset.caption || link.textContent.trim();
+    }
+
+    hoverImg.style.display = "block";
+    if (hoverImg.getAttribute("src") !== src) {
+        hoverImg.src = src;
+    }
+
+    hoverCard.classList.add("is-visible");
+    positionHoverCard(clientX, clientY);
+}
+
+function renderTab(tabKey) {
+    const item = tabsData[tabKey];
+    if (!item || !panel) return;
+
+    buttons.forEach((b) => b.classList.toggle("active", b.dataset.tab === tabKey));
+    panel.innerHTML = `<h3>${item.title}</h3>${item.content}`;
+}
+
+
+const initialBtn = document.querySelector(".tab-btn.active") || buttons[0];
+if (initialBtn?.dataset.tab) {
+    renderTab(initialBtn.dataset.tab);
+}
+
 buttons.forEach((btn) => {
     btn.addEventListener("click", () => {
-        const item = tabsData[btn.dataset.tab];
-        if (!item || !panel) return;
-
-        buttons.forEach((b) => b.classList.remove("active"));
-        btn.classList.add("active");
-
-        panel.innerHTML = `<h3>${item.title}</h3>${item.content}`;
+        hideHoverCard();
+        renderTab(btn.dataset.tab);
     });
 });
+
+document.addEventListener("mouseover", (e) => {
+    const link = e.target.closest("#tabcontent a[data-preview]");
+    if (!link) return;
+    lastMouse = { x: e.clientX, y: e.clientY };
+    if (link !== activeLink) {
+        showHoverCard(link, e.clientX, e.clientY);
+    }
+});
+
+document.addEventListener("mousemove", (e) => {
+    lastMouse = { x: e.clientX, y: e.clientY };
+    if (!activeLink) return;
+    positionHoverCard(e.clientX, e.clientY);
+});
+
+document.addEventListener("mouseout", (e) => {
+    if (!activeLink) return;
+    const fromLink = e.target.closest("#tabcontent a[data-preview]");
+    const toLink = e.relatedTarget?.closest?.("#tabcontent a[data-preview]");
+    if (fromLink === activeLink && toLink !== activeLink) {
+        hideHoverCard();
+    }
+});
+
+if (hoverImg) {
+    hoverImg.addEventListener("load", () => {
+        if (activeLink) {
+            positionHoverCard(lastMouse.x, lastMouse.y);
+        }
+    });
+
+    hoverImg.addEventListener("error", () => {
+        hoverImg.removeAttribute("src");
+        hoverImg.style.display = "none";
+        if (activeLink) {
+            positionHoverCard(lastMouse.x, lastMouse.y);
+        }
+    });
+}
