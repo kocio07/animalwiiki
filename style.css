@@ -156,7 +156,6 @@ body{
     display: flex;
     flex-direction: column;
     gap: 10px;
-    background-color: #45475a;
     border-radius: 10px;
     color: var(--accent);
     padding: 20px;
