@@ -26,13 +26,27 @@ const tabsData = {
         title: "Mythology and beliefs",
         content: `
             <h4>Ancient Egypt</h4>
-            <p> 
+            <p>
                 In ancient Egypt cats were respected as predators of the home because they hunted snakes and rodents.
-                The goddess <a href="https://en.wikipedia.org/wiki/Bastet"><b>Bastet</b></a> was often shown as women with cat's head
+                The goddess <a href="https://en.wikipedia.org/wiki/Bastet" target="_blank" rel="noopener noreferrer" data-preview="https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Bastet.svg/250px-Bastet.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail" data-caption="Bastet"><b>Bastet</b></a> was often shown as women with cat's head
                 and represented home fertility, and protection, while the lioness
-                goddess <a href="https://en.wikipedia.org/wiki/Sekhmet"><b>Sekhmet</b>
+                goddess <a href="https://en.wikipedia.org/wiki/Sekhmet" target="_blank" rel="noopener noreferrer" data-preview="https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Sekhmet.svg/250px-Sekhmet.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail" data-caption="Sekhmet"><b>Sekhmet</b></a>
                 symbolized war and healing.
-        
+            </p>
+            <h4>East Asia</h4>
+            <p>
+                In Japan the <a href="https://en.wikipedia.org/wiki/Maneki-neko" target="_blank" rel="noopener noreferrer" data-preview="https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Manekineko1003.jpg/250px-Manekineko1003.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail" data-caption="Maneki-neko"><b>Maneki neko</b></a> figurine is a common symbol
+                of good luck placed at the entrance of shops and homes. Japanese folklore also features cat spirits called <a href="https://en.wikipedia.org/wiki/Y%C5%8Dkai" target="_blank" rel="noopener noreferrer" data-preview="https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Kyosai%2C_Yokai_image.jpg/250px-Kyosai%2C_Yokai_image.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail" data-caption="Yōkai"><b>yōkai</b></a>
+                such as <a href="https://en.wikipedia.org/wiki/Bakeneko" target="_blank" rel="noopener noreferrer" data-preview="https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Buson_Bakeneko.jpg/250px-Buson_Bakeneko.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail" data-caption="Bakeneko"><b>Bakeneko</b></a> and <a href="https://en.wikipedia.org/wiki/Nekomata" target="_blank" rel="noopener noreferrer" data-preview="https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Suushi_Nekomata.jpg/250px-Suushi_Nekomata.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail" data-caption="Nekomata"><b>Nekomata</b></a>
+                with multiple tails. They were believed to gain supernatural powers with age.
+            </p>
+            <h4>European superstitions</h4>
+            <p>
+                In Norse mythology the goddess <a href="https://en.wikipedia.org/wiki/Freyja" target="_blank" rel="noopener noreferrer" data-preview="https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Freyja_and_the_Necklace_by_James_Doyle_Penrose%2C_1890.jpg/250px-Freyja_and_the_Necklace_by_James_Doyle_Penrose%2C_1890.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail" data-caption="Freyja"><b>Freyja</b></a> rode a chariot pulled by two large cats.
+                Later, in medieval Europe, cats-especially black ones-were often unfairly linked with witches
+                and bad luck, even though in some regions (like parts of the UK and Japan) a black cat is still
+                considered a sign of good fortune.
+            </p>
         `
     },
     games: {
@@ -106,7 +120,6 @@ function renderTab(tabKey) {
     buttons.forEach((b) => b.classList.toggle("active", b.dataset.tab === tabKey));
     panel.innerHTML = `<h3>${item.title}</h3>${item.content}`;
 }
-
 
 const initialBtn = document.querySelector(".tab-btn.active") || buttons[0];
 if (initialBtn?.dataset.tab) {
