@@ -44,8 +44,8 @@ const wikiData = {
                 <h4>European superstitions</h4>
                 <p>
                     In Norse mythology the goddess <a href="https://en.wikipedia.org/wiki/Freyja" target="_blank" rel="noopener noreferrer" data-preview="https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Freyja_and_the_Necklace_by_James_Doyle_Penrose%2C_1890.jpg/250px-Freyja_and_the_Necklace_by_James_Doyle_Penrose%2C_1890.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail" data-caption="Freyja"><b>Freyja</b></a> rode a chariot pulled by two large cats.
-                    Later, in medieval Europe, cats-especially black ones-were often unfairly linked with witches
-                    and bad luck, even though in some regions (like parts of the UK and Japan) a black cat is still
+                    Later in medieval Europe, cats-especially black ones-were often unfairly linked with witches
+                    and bad luck even though in some regions (like parts of the UK and Japan) a black cat is still
                     considered a sign of good fortune.
                 </p>
             `
@@ -74,6 +74,12 @@ const wikiData = {
                     <li><a href="https://en.wikipedia.org/wiki/Fantastic_Mr._Fox_(film)" target="_blank" rel="noopener noreferrer" data-preview="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Ftse1.mm.bing.net%2Fth%2Fid%2FOIP.oEdjegzi6slvNtW9KTzaKgHaH5%3Fr%3D0%26pid%3DApi&f=1&ipt=645b0248af3ea3d0f498db8ba2c7486a5e28fe5c54c18dba3012e3ab5dd91a68&ipo=images" data-caption="Fantastic Mr. Fox">Fantastic Mr. Fox   </a></li>
                     <li><a href="https://en.wikipedia.org/wiki/The_Wild_Robot" target="_blank" rel="noopener noreferrer" data-preview="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Ftse2.mm.bing.net%2Fth%2Fid%2FOIP.MvP3qpwlLx0jokfWQB4IWgAAAA%3Fr%3D0%26pid%3DApi&f=1&ipt=9ab5ffb634ba80afae3336e0186485cf445be6f428f7045dc17fcbe4e75bacb5&ipo=images" data-caption="Fink">Fink(it's kinda new from Wild Robot)</a></li>
                     <li><a href="https://en.wikipedia.org/wiki/Zootopia" target="_blank" rel="noopener noreferrer" data-preview="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fwallpaperaccess.com%2Ffull%2F4474927.jpg&f=1&nofb=1&ipt=91f5d1c87b8a9f918351fefa71bed59cea5dfef68f0318a3d8a8f31ade1496af&ipo=images" data-caption="Nick Wilde">Nick Wilde</a></li>
+                <h4>Art and poetry</h4>
+                <p>In art and book illustrations, the fox usually symbolizes cleverness, trickery, and adaptability but <a href="https://pl.wikipedia.org/wiki/Antoine_de_Saint-Exup%C3%A9ry">Antoine de Saint-Exupéry</a>
+                made something incredible. He flipped this stereotype and made fox a trustwortfy friend. In book <a href=https://en.wikipedia.org/wiki/The_Little_Prince">"Little Prince"</a> written by him
+                fox becomes something more than an animal. Creature explained to Little Prince what is friendship and how to create bonds. It's amazing! Author
+                made that because he wanted to show that everyone has a heart. I think it's briliant. ( I wanted to write this in here cus its interesting)
+                    
                     `       
         },
         myth: {
