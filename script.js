@@ -1,67 +1,108 @@
-const tabsData = {
-    pop: {
-        title: "Pop culture and art",
-        content: `
-            <h4>Movies, series and animation</h4>
-            <ul>
-                <li><a href="https://en.wikipedia.org/wiki/Garfield" target="_blank" rel="noopener noreferrer" data-preview="https://thumb.wikimedia.org/wikipedia/en/thumb/4/46/Garfieldand_friends.png/250px-Garfieldand_friends.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail" data-caption="Garfield">Garfield</a></li>
-                <li><a href="https://en.wikipedia.org/wiki/Tom_and_Jerry" target="_blank" rel="noopener noreferrer" data-preview="https://thumb.wikimedia.org/wikipedia/en/thumb/6/6e/Titlecard_T%26J.jpeg/250px-Titlecard_T%26J.jpeg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail" data-caption="Tom and Jerry">Tom and Jerry</a></li>
-                <li><a href="https://en.wikipedia.org/wiki/Puss_in_Boots_(2011_animated_feature_film)" target="_blank" rel="noopener noreferrer" data-preview="https://thumb.wikimedia.org/wikipedia/en/thumb/2/2a/Puss_in_Boots_%282011_animated_feature_film%29.jpg/250px-Puss_in_Boots_%282011_animated_feature_film%29.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail" data-caption="Puss in Boots">Puss in Boots</a></li>
-            </ul>
-            <h4>Anime and manga</h4>
-            <ul>
-                <li><a href="https://ghibli.fandom.com/wiki/Jiji" target="_blank" rel="noopener noreferrer" data-preview="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fmedia.giphy.com%2Fmedia%2F9SVdZvlJYzTdS%2Fgiphy.gif&f=1&nofb=1&ipt=a29d2781a8264f37c80e16423ac912be8df0eac71aa5d2d888c98aa07ca62235&ipo=images" data-caption="Jiji">Jiji</a></li>
-                <li><a href="https://sailormoon.fandom.com/wiki/Luna_(anime)" target="_blank" rel="noopener noreferrer" data-preview="https://static.wikia.nocookie.net/sailormoon/images/0/0f/Luna_cat_ong_cute_uwu_kawaii.png/revision/latest?cb=20210212192005" data-caption="Luna">Luna</a></li>
-                <li><a href="https://fairytail.fandom.com/wiki/Happy" target="_blank" rel="noopener noreferrer" data-preview="https://static.wikia.nocookie.net/fairytail/images/4/41/Happy_proposal.png/revision/latest/scale-to-width-down/268?cb=20190204191609" data-caption="Happy">Happy</a></li>
-            </ul>
-            <h4>Art</h4>
-            <ul>
-                <li><a href="https://fr.wikipedia.org/wiki/Tourn%C3%A9e_du_Chat_noir" target="_blank" rel="noopener noreferrer" data-preview="https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Th%C3%A9ophile-Alexandre_Steinlen_-_Tourn%C3%A9e_du_Chat_Noir_de_Rodolphe_Salis_%28Tour_of_Rodolphe_Salis%27_Chat_Noir%29_-_Google_Art_Project.jpg/330px-Th%C3%A9ophile-Alexandre_Steinlen_-_Tourn%C3%A9e_du_Chat_Noir_de_Rodolphe_Salis_%28Tour_of_Rodolphe_Salis%27_Chat_Noir%29_-_Google_Art_Project.jpg?utm_source=fr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail" data-caption="Tournée du Chat Noir (1896)">Théophile Alexandre Steinlen - Tournée du Chat Noir (1896)</a></li>
-                <li><a href="https://www.artchive.com/artwork/the-contented-mascot-louis-wain/" target="_blank" rel="noopener noreferrer" data-preview="https://www.artchive.com/wp-content/uploads/2024/08/the-contented-mascot-louis-wain.jpg" data-caption="The Contented Mascot">Louis Wain - The Contented Mascot</a></li>
-                <li><a href="https://www.artchive.com/artwork/the-king-of-cats-balthus-1935/" target="_blank" rel="noopener noreferrer" data-preview="https://www.artchive.com/wp-content/uploads/2024/08/The-King-of-Cats-Balthus-1935-.jpg" data-caption="The King of Cats (1935)">Balthus – The King of Cats (1935)</a></li>
-            </ul>
-        `
+const wikiData = {
+    cat: {
+        pop: {
+            title: "Pop culture and art",
+            content: `
+                <h4>Movies, series and animation</h4>
+                <ul>
+                    <li><a href="https://en.wikipedia.org/wiki/Garfield" target="_blank" rel="noopener noreferrer" data-preview="https://thumb.wikimedia.org/wikipedia/en/thumb/4/46/Garfieldand_friends.png/250px-Garfieldand_friends.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail" data-caption="Garfield">Garfield</a></li>
+                    <li><a href="https://en.wikipedia.org/wiki/Tom_and_Jerry" target="_blank" rel="noopener noreferrer" data-preview="https://thumb.wikimedia.org/wikipedia/en/thumb/6/6e/Titlecard_T%26J.jpeg/250px-Titlecard_T%26J.jpeg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail" data-caption="Tom and Jerry">Tom and Jerry</a></li>
+                    <li><a href="https://en.wikipedia.org/wiki/Puss_in_Boots_(2011_animated_feature_film)" target="_blank" rel="noopener noreferrer" data-preview="https://thumb.wikimedia.org/wikipedia/en/thumb/2/2a/Puss_in_Boots_%282011_animated_feature_film%29.jpg/250px-Puss_in_Boots_%282011_animated_feature_film%29.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail" data-caption="Puss in Boots">Puss in Boots</a></li>
+                </ul>
+                <h4>Anime and manga</h4>
+                <ul>
+                    <li><a href="https://ghibli.fandom.com/wiki/Jiji" target="_blank" rel="noopener noreferrer" data-preview="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fmedia.giphy.com%2Fmedia%2F9SVdZvlJYzTdS%2Fgiphy.gif&f=1&nofb=1&ipt=a29d2781a8264f37c80e16423ac912be8df0eac71aa5d2d888c98aa07ca62235&ipo=images" data-caption="Jiji">Jiji</a></li>
+                    <li><a href="https://sailormoon.fandom.com/wiki/Luna_(anime)" target="_blank" rel="noopener noreferrer" data-preview="https://static.wikia.nocookie.net/sailormoon/images/0/0f/Luna_cat_ong_cute_uwu_kawaii.png/revision/latest?cb=20210212192005" data-caption="Luna">Luna</a></li>
+                    <li><a href="https://fairytail.fandom.com/wiki/Happy" target="_blank" rel="noopener noreferrer" data-preview="https://static.wikia.nocookie.net/fairytail/images/4/41/Happy_proposal.png/revision/latest/scale-to-width-down/268?cb=20190204191609" data-caption="Happy">Happy</a></li>
+                </ul>
+                <h4>Art</h4>
+                <ul>
+                    <li><a href="https://fr.wikipedia.org/wiki/Tourn%C3%A9e_du_Chat_noir" target="_blank" rel="noopener noreferrer" data-preview="https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Th%C3%A9ophile-Alexandre_Steinlen_-_Tourn%C3%A9e_du_Chat_Noir_de_Rodolphe_Salis_%28Tour_of_Rodolphe_Salis%27_Chat_Noir%29_-_Google_Art_Project.jpg/330px-Th%C3%A9ophile-Alexandre_Steinlen_-_Tourn%C3%A9e_du_Chat_Noir_de_Rodolphe_Salis_%28Tour_of_Rodolphe_Salis%27_Chat_Noir%29_-_Google_Art_Project.jpg?utm_source=fr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail" data-caption="Tournée du Chat Noir (1896)">Théophile Alexandre Steinlen - Tournée du Chat Noir (1896)</a></li>
+                    <li><a href="https://www.artchive.com/artwork/the-contented-mascot-louis-wain/" target="_blank" rel="noopener noreferrer" data-preview="https://www.artchive.com/wp-content/uploads/2024/08/the-contented-mascot-louis-wain.jpg" data-caption="The Contented Mascot">Louis Wain - The Contented Mascot</a></li>
+                    <li><a href="https://www.artchive.com/artwork/the-king-of-cats-balthus-1935/" target="_blank" rel="noopener noreferrer" data-preview="https://www.artchive.com/wp-content/uploads/2024/08/The-King-of-Cats-Balthus-1935-.jpg" data-caption="The King of Cats (1935)">Balthus – The King of Cats (1935)</a></li>
+                </ul>
+            `
+        },
+        myth: {
+            title: "Mythology and beliefs",
+            content: `
+                <h4>Ancient Egypt</h4>
+                <p>
+                    In ancient Egypt cats were respected as predators of the home because they hunted snakes and rodents.
+                    The goddess <a href="https://en.wikipedia.org/wiki/Bastet" target="_blank" rel="noopener noreferrer" data-preview="https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Bastet.svg/250px-Bastet.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail" data-caption="Bastet"><b>Bastet</b></a> was often shown as women with cat's head
+                    and represented home fertility, and protection, while the lioness
+                    goddess <a href="https://en.wikipedia.org/wiki/Sekhmet" target="_blank" rel="noopener noreferrer" data-preview="https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Sekhmet.svg/250px-Sekhmet.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail" data-caption="Sekhmet"><b>Sekhmet</b></a>
+                    symbolized war and healing.
+                </p>
+                <h4>East Asia</h4>
+                <p>
+                    In Japan the <a href="https://en.wikipedia.org/wiki/Maneki-neko" target="_blank" rel="noopener noreferrer" data-preview="https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Manekineko1003.jpg/250px-Manekineko1003.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail" data-caption="Maneki-neko"><b>Maneki neko</b></a> figurine is a common symbol
+                    of good luck placed at the entrance of shops and homes. Japanese folklore also features cat spirits called <a href="https://en.wikipedia.org/wiki/Y%C5%8Dkai" target="_blank" rel="noopener noreferrer" data-preview="https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Kyosai%2C_Yokai_image.jpg/250px-Kyosai%2C_Yokai_image.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail" data-caption="Yōkai"><b>yōkai</b></a>
+                    such as <a href="https://en.wikipedia.org/wiki/Bakeneko" target="_blank" rel="noopener noreferrer" data-preview="https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Buson_Bakeneko.jpg/250px-Buson_Bakeneko.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail" data-caption="Bakeneko"><b>Bakeneko</b></a> and <a href="https://en.wikipedia.org/wiki/Nekomata" target="_blank" rel="noopener noreferrer" data-preview="https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Suushi_Nekomata.jpg/250px-Suushi_Nekomata.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail" data-caption="Nekomata"><b>Nekomata</b></a>
+                    with multiple tails. They were believed to gain supernatural powers with age.
+                </p>
+                <h4>European superstitions</h4>
+                <p>
+                    In Norse mythology the goddess <a href="https://en.wikipedia.org/wiki/Freyja" target="_blank" rel="noopener noreferrer" data-preview="https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Freyja_and_the_Necklace_by_James_Doyle_Penrose%2C_1890.jpg/250px-Freyja_and_the_Necklace_by_James_Doyle_Penrose%2C_1890.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail" data-caption="Freyja"><b>Freyja</b></a> rode a chariot pulled by two large cats.
+                    Later, in medieval Europe, cats-especially black ones-were often unfairly linked with witches
+                    and bad luck, even though in some regions (like parts of the UK and Japan) a black cat is still
+                    considered a sign of good fortune.
+                </p>
+            `
+        },
+        games: {
+            title: "Games and entertainment",
+            content: `
+                <h4>Video games</h4>
+                <p>
+                    Cats appear in video games both as main characters and loyal companions. In <a href="https://store.steampowered.com/app/1332010/Stray/" target="_blank" rel="noopener noreferrer" data-preview="https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1332010/71daca1910d664d31240b9623a495e0c0828807f/header.jpg?t=1785424330" data-caption="Stray"><b>Stray</b></a>
+                    the player controls a stray cat navigating a neon lit cyberpunk city full of robots.
+                    In the <a href="https://store.steampowered.com/app/1809540/Nine_Sols/" target="_blank" rel="noopener noreferrer" data-preview="https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1809540/header.jpg?t=1782464830" data-caption="Nine Sols"><b>Nine sols</b></a> you play as Yi in wolrd inspired by
+                    Taoism and cyberpunk ( this game is peak, trust )
+                </p>
+            `
+        }
     },
-    myth: {
-        title: "Mythology and beliefs",
-        content: `
-            <h4>Ancient Egypt</h4>
-            <p>
-                In ancient Egypt cats were respected as predators of the home because they hunted snakes and rodents.
-                The goddess <a href="https://en.wikipedia.org/wiki/Bastet" target="_blank" rel="noopener noreferrer" data-preview="https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Bastet.svg/250px-Bastet.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail" data-caption="Bastet"><b>Bastet</b></a> was often shown as women with cat's head
-                and represented home fertility, and protection, while the lioness
-                goddess <a href="https://en.wikipedia.org/wiki/Sekhmet" target="_blank" rel="noopener noreferrer" data-preview="https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Sekhmet.svg/250px-Sekhmet.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail" data-caption="Sekhmet"><b>Sekhmet</b></a>
-                symbolized war and healing.
-            </p>
-            <h4>East Asia</h4>
-            <p>
-                In Japan the <a href="https://en.wikipedia.org/wiki/Maneki-neko" target="_blank" rel="noopener noreferrer" data-preview="https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Manekineko1003.jpg/250px-Manekineko1003.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail" data-caption="Maneki-neko"><b>Maneki neko</b></a> figurine is a common symbol
-                of good luck placed at the entrance of shops and homes. Japanese folklore also features cat spirits called <a href="https://en.wikipedia.org/wiki/Y%C5%8Dkai" target="_blank" rel="noopener noreferrer" data-preview="https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Kyosai%2C_Yokai_image.jpg/250px-Kyosai%2C_Yokai_image.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail" data-caption="Yōkai"><b>yōkai</b></a>
-                such as <a href="https://en.wikipedia.org/wiki/Bakeneko" target="_blank" rel="noopener noreferrer" data-preview="https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Buson_Bakeneko.jpg/250px-Buson_Bakeneko.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail" data-caption="Bakeneko"><b>Bakeneko</b></a> and <a href="https://en.wikipedia.org/wiki/Nekomata" target="_blank" rel="noopener noreferrer" data-preview="https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Suushi_Nekomata.jpg/250px-Suushi_Nekomata.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail" data-caption="Nekomata"><b>Nekomata</b></a>
-                with multiple tails. They were believed to gain supernatural powers with age.
-            </p>
-            <h4>European superstitions</h4>
-            <p>
-                In Norse mythology the goddess <a href="https://en.wikipedia.org/wiki/Freyja" target="_blank" rel="noopener noreferrer" data-preview="https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Freyja_and_the_Necklace_by_James_Doyle_Penrose%2C_1890.jpg/250px-Freyja_and_the_Necklace_by_James_Doyle_Penrose%2C_1890.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail" data-caption="Freyja"><b>Freyja</b></a> rode a chariot pulled by two large cats.
-                Later, in medieval Europe, cats-especially black ones-were often unfairly linked with witches
-                and bad luck, even though in some regions (like parts of the UK and Japan) a black cat is still
-                considered a sign of good fortune.
-            </p>
-        `
+
+    fox: {
+        pop: {
+            title: "Pop culture and art",
+            content: `<p>Fox pop culture placeholder</p>`
+        },
+        myth: {
+            title: "Mythology and beliefs",
+            content: `<p>Fox mythology placeholder</p>`
+        },
+        games: {
+            title: "Games and entertainment",
+            content: `<p>Fox games placeholder</p>`
+        }
     },
-    games: {
-        title: "Games and entertainment",
-        content: `
-            <h4>Video games</h4>
-            <p>
-                Cats appear in video games both as main characters and loyal companions. In <a href="https://store.steampowered.com/app/1332010/Stray/" target="_blank" rel="noopener noreferrer" data-preview="https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1332010/71daca1910d664d31240b9623a495e0c0828807f/header.jpg?t=1785424330" data-caption="Stray"><b>Stray</b></a>
-                the player controls a stray cat navigating a neon lit cyberpunk city full of robots.
-                In the <a href="https://store.steampowered.com/app/1809540/Nine_Sols/" target="_blank" rel="noopener noreferrer" data-preview="https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1809540/header.jpg?t=1782464830" data-caption="Nine Sols"><b>Nine sols</b></a> you play as Yi in wolrd inspired by
-                Taoism and cyberpunk ( this game is peak, trust )
-            </p>
-        `
+
+    wolf: {
+        pop: {
+            title: "Pop culture and art",
+            content: `<p>Wolf pop culture placeholder</p>`
+        },
+        myth: {
+            title: "Mythology and beliefs",
+            content: `<p>Wolf mythology placeholder</p>`
+        },
+        games: {
+            title: "Games and entertainment",
+            content: `<p>Wolf games placeholder</p>`
+        }
     }
 };
+
+function getCurrentAnimalKey() {
+    if (document.body.classList.contains("theme-fox")) return "fox";
+    if (document.body.classList.contains("theme-wolf")) return "wolf";
+    return "cat";
+}
+
+const currentAnimal = getCurrentAnimalKey();
+const tabsData = wikiData[currentAnimal] || wikiData.cat;
 
 const buttons = document.querySelectorAll(".tab-btn");
 const panel = document.getElementById("tabcontent");
