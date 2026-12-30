@@ -67,7 +67,14 @@ const wikiData = {
     fox: {
         pop: {
             title: "Pop culture and art",
-            content: `<p>Fox pop culture placeholder</p>`
+            content: `
+                <h4>Movies, series and animation</h4>
+                <ul>
+                    <li><a href="https://en.wikipedia.org/wiki/Robin_Hood_(1973_film)" target="_blank" rel="noopener noreferrer" data-preview="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fi.pinimg.com%2F736x%2Fc0%2F88%2F48%2Fc08848ab4656c71f7ecad11a2fbb128e.jpg&f=1&nofb=1&ipt=5cc9871e451ff0ae7c56216d55e569bfff782bbb34441917582e27d8fe429b0f&ipo=images" data-caption="Robin Hood">Robin Hood(Disney)</a></li>
+                    <li><a href="https://en.wikipedia.org/wiki/Fantastic_Mr._Fox_(film)" target="_blank" rel="noopener noreferrer" data-preview="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Ftse1.mm.bing.net%2Fth%2Fid%2FOIP.oEdjegzi6slvNtW9KTzaKgHaH5%3Fr%3D0%26pid%3DApi&f=1&ipt=645b0248af3ea3d0f498db8ba2c7486a5e28fe5c54c18dba3012e3ab5dd91a68&ipo=images" data-caption="Fantastic Mr. Fox">Fantastic Mr. Fox   </a></li>
+                    <li><a href="https://en.wikipedia.org/wiki/The_Wild_Robot" target="_blank" rel="noopener noreferrer" data-preview="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Ftse2.mm.bing.net%2Fth%2Fid%2FOIP.MvP3qpwlLx0jokfWQB4IWgAAAA%3Fr%3D0%26pid%3DApi&f=1&ipt=9ab5ffb634ba80afae3336e0186485cf445be6f428f7045dc17fcbe4e75bacb5&ipo=images" data-caption="Fink">Fink(it's kinda new from Wild Robot)</a></li>
+                    <li><a href="https://en.wikipedia.org/wiki/Zootopia" target="_blank" rel="noopener noreferrer" data-preview="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fwallpaperaccess.com%2Ffull%2F4474927.jpg&f=1&nofb=1&ipt=91f5d1c87b8a9f918351fefa71bed59cea5dfef68f0318a3d8a8f31ade1496af&ipo=images" data-caption="Nick Wilde">Nick Wilde</a></li>
+                    `       
         },
         myth: {
             title: "Mythology and beliefs",
