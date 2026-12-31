@@ -91,6 +91,7 @@ const wikiData = {
             while Chinese <a href="https://en.wikipedia.org/wiki/Huli_jing" target="_blank" rel="noopener noreferrer" data-preview="https://upload.wikimedia.org/wikipedia/commons/0/05/NineTailsFox.JPG?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail_unscaled" target="_blank" rel="noopener noreferrer" data-preview="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fwallpaperaccess.com%2Ffull%2F4474927.jpg&f=1&nofb=1&ipt=91f5d1c87b8a9f918351fefa71bed59cea5dfef68f0318a3d8a8f31ade1496af&ipo=images" data-caption="Huli jing">Huli jing</a> and Korean <a href="https://en.wikipedia.org/wiki/Gumiho target="_blank" rel="noopener noreferrer" data-preview="https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/KUMIHO.jpg/250px-KUMIHO.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail" target="_blank" rel="noopener noreferrer" data-preview="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fwallpaperaccess.com%2Ffull%2F4474927.jpg&f=1&nofb=1&ipt=91f5d1c87b8a9f918351fefa71bed59cea5dfef68f0318a3d8a8f31ade1496af&ipo=images" data-caption="Gumiho">Gumiho</a>
             span everything from omens and guardians
             to dangerous tricksters.
+            </p>
             
             
             
@@ -99,7 +100,15 @@ const wikiData = {
         },
         games: {
             title: "Games and entertainment",
-            content: `<p>Fox games placeholder</p>`
+            content: `
+            <h4>Video games</h4.
+            <p>Foxes show up in games both as full protagonists and as cosmetic elements. 
+            In <a href="https://store.steampowered.com/app/553420/TUNIC/" target="_blank" rel="noopener noreferrer" data-preview="https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/553420/header.jpg?t=1783359656" data-caption="Tunic">Tunic</a>
+            you play as a tiny fox exploring a mysterious ruin-filled world full of secrets.
+            Kitsune aesthetics are super common in multiplayer games. For example in League of Legends Ahri has wonderful 
+            <a href="https://www.youtube.com/watch?v=bQFrqlRnIo8" target="_blank" rel="noopener noreferrer" data-preview="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Frare-gallery.com%2Fuploads%2Fposts%2F344055-Ahri-Spirit-Blossom-League-of-Legends-LoL-Video-Game.jpg&f=1&nofb=1&ipt=0d3f8b949df08dad7006cf2a1184117e57f47791dd5441de0da79757f59eb8d0&ipo=images" data-caption=" Spirit Blossom Ahri"> Spirit Blossom skin</a>
+            or in Valorant there is <a href="https://www.youtube.com/watch?v=X8xPflA9qks" target="_blank" rel="noopener noreferrer" data-preview="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fgameriv.com%2Fwp-content%2Fuploads%2F2026%2F01%2FVALORANT-Ayakashi-Skin-Bundle.jpg&f=1&nofb=1&ipt=2b5e8ecf717378b81137f6a8b3cb063571cc7d0b1c4ff06ee3009cf3eb1395b1&ipo=images" data-caption=" Ayakashi Collection">Ayakashi collection </a>
+            `
         }
     },
 
