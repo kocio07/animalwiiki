@@ -84,7 +84,16 @@ const wikiData = {
         },
         myth: {
             title: "Mythology and beliefs",
-            content: `<p>Fox mythology placeholder</p>`
+            content: `
+            <h4>East Asia</h4>
+            <p>In East Asia folklore foxes are famous shapeshifters tied to magic, memory and disguise.
+            In Japan <a href="https://en.wikipedia.org/wiki/Kitsune" target="_blank" rel="noopener noreferrer" data-preview="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Yoshitoshi_-_100_Aspects_of_the_Moon_-_91.jpg/250px-Yoshitoshi_-_100_Aspects_of_the_Moon_-_91.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail" data-caption="Kitsune">Kitsune</a> can serve messengers of <a href="https://en.wikipedia.org/wiki/Inari_%C5%8Ckami" target="_blank" rel="noopener noreferrer" data-preview="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Blacksmith_Munechika%2C_helped_by_a_fox_spirit%2C_forging_the_blade_Ko-Gitsune_Maru%2C_by_Ogata_Gekk%C5%8D.jpg/250px-Blacksmith_Munechika%2C_helped_by_a_fox_spirit%2C_forging_the_blade_Ko-Gitsune_Maru%2C_by_Ogata_Gekk%C5%8D.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail" data-caption="Inari Okami with fox">Inari</a> and grow more tails with age,
+            while Chinese <a href="https://en.wikipedia.org/wiki/Huli_jing" target="_blank" rel="noopener noreferrer" data-preview="https://upload.wikimedia.org/wikipedia/commons/0/05/NineTailsFox.JPG?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail_unscaled" data-caption="Huli Jing">Huli jing</a></li>
+            
+            
+            
+            
+            `
         },
         games: {
             title: "Games and entertainment",
