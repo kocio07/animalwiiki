@@ -117,7 +117,18 @@ const wikiData = {
     wolf: {
         pop: {
             title: "Pop culture and art",
-            content: `<p>Wolf pop culture placeholder</p>`
+            content: `
+            <h4>Movies, series and animation</h4>
+            <ul>
+                <li><a href="https://en.wikipedia.org/wiki/Puss_in_Boots:_The_Last_Wish" target="_blank" rel="noopener noreferrer" data-preview="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fstatic.wikitide.net%2Fgreatcharacterswiki%2F3%2F3a%2FDeath_(Puss_in_Boots-_The_Last_Wish).jpg&f=1&nofb=1&ipt=ad32493e02a59636777f69150301e6491f075cb8da51bfc3b43718dce24622aa&ipo=images" data-caption="Death">Death(Puss in Boots The Last Wish) </a>(my favourite antagonist so far)</li>
+                <li><a href="https://en.wikipedia.org/wiki/Akela_(The_Jungle_Book)" target="_blank" rel="noopener noreferrer" data-preview="https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/The_Two_Jungle_Books_1895_Akela%2C_the_Lone_Wolf.jpg/250px-The_Two_Jungle_Books_1895_Akela%2C_the_Lone_Wolf.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail" data-caption="Akela">Akela (The Jungle Book)</a></li>
+                <li><a href="https://en.wikipedia.org/wiki/Little_Red_Riding_Hood" target="_blank" rel="noopener noreferrer" data-preview="https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Little_Red_Riding_Hood_-_J._W._Smith.jpg/250px-Little_Red_Riding_Hood_-_J._W._Smith.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail" data-caption="Big Bad Wolf">Big Bad Wolf (Little Red Riding Hood)</a></li>
+            </ul>
+            <h4>Anime and manga</h4>
+                <p>Similar to how "The Little Prince" broke the classic fox archetype <a href="https://en.wikipedia.org/wiki/Beastars">Beastars</a> flips
+                the usual "big bad wolf" stereotype with <a href="https://en.wikipedia.org/wiki/Legoshi" target="_blank" rel="noopener noreferrer" data-preview="https://thumb.wikimedia.org/wikipedia/en/thumb/5/57/Legoshi_in_Beastars.jpg/250px-Legoshi_in_Beastars.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail" data-caption="Legoshi">Legoshi</a>. He is sensetive, kind, caring
+                and conflicted about his own instincts.
+            `
         },
         myth: {
             title: "Mythology and beliefs",
