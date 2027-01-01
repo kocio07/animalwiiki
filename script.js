@@ -128,11 +128,30 @@ const wikiData = {
                 <p>Similar to how "The Little Prince" broke the classic fox archetype <a href="https://en.wikipedia.org/wiki/Beastars">Beastars</a> flips
                 the usual "big bad wolf" stereotype with <a href="https://en.wikipedia.org/wiki/Legoshi" target="_blank" rel="noopener noreferrer" data-preview="https://thumb.wikimedia.org/wikipedia/en/thumb/5/57/Legoshi_in_Beastars.jpg/250px-Legoshi_in_Beastars.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail" data-caption="Legoshi">Legoshi</a>. He is sensetive, kind, caring
                 and conflicted about his own instincts.
+                </p>
             `
         },
         myth: {
             title: "Mythology and beliefs",
-            content: `<p>Wolf mythology placeholder</p>`
+            content: `
+            <h4>Norse mythology</h4>
+            In Norse mythology, wolves sit at the center of cosmic tension: the monstrous
+            <a href="https://en.wikipedia.org/wiki/Fenrir" target="_blank" rel="noopener noreferrer" data-preview="https://upload.wikimedia.org/wikipedia/commons/1/18/Tyr_and_Fenrir-John_Bauer.jpg" data-caption="Fenrir"><b>Fenrir</b></a>
+            is bound by the gods for his role in Ragnarök,
+            <a href="https://en.wikipedia.org/wiki/Sk%C3%B6ll" target="_blank" rel="noopener noreferrer" data-preview="https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/The_Wolves_Pursuing_Sol_and_Mani.jpg/1280px-The_Wolves_Pursuing_Sol_and_Mani.jpg" data-caption="Sköll"><b>Sköll</b></a>
+            and
+            <a href="https://en.wikipedia.org/wiki/Hati_Hr%C3%B3%C3%B0vitnisson" target="_blank" rel="noopener noreferrer" data-preview="https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/The_Wolves_Pursuing_Sol_and_Mani.jpg/1280px-The_Wolves_Pursuing_Sol_and_Mani.jpg" data-caption="Hati"><b>Hati</b></a>
+            chase the sun and moon, and the loyal pair
+            <a href="https://en.wikipedia.org/wiki/Geri_and_Freki" target="_blank" rel="noopener noreferrer" data-preview="https://upload.wikimedia.org/wikipedia/commons/3/31/Odin%2C_Sleipnir%2C_Geri%2C_Freki%2C_Huginn_and_Muninn_by_Fr%C3%B8lich.jpg" data-caption="Geri and Freki"><b>Geri and Freki</b></a>
+            accompany Odin.
+            <p>
+            Other traditions lean into guardianship or fear—from the Roman she-wolf
+            <a href="https://en.wikipedia.org/wiki/Capitoline_Wolf" target="_blank" rel="noopener noreferrer" data-preview="https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Lupa_Capitolina%2C_Rome.jpg/1280px-Lupa_Capitolina%2C_Rome.jpg" data-caption="Capitoline Wolf (Lupa)"><b>Lupa</b></a>
+            who raised Romulus and Remus, to European <b>werewolf</b> legends and Indigenous North American views of the wolf as a symbol of pack loyalty and kin.
+            </p>
+
+
+            `
         },
         games: {
             title: "Games and entertainment",
