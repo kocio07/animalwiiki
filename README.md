@@ -1,6 +1,6 @@
 # Animal Wiki
 
-Live demo: https://kocio07.github.io/animalwiiki/index.html
+Live demo: https://kocio07.github.io/animalwiiki/
 
 ![Screenshot of my site](images/smolwiki.png)
 
