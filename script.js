@@ -145,9 +145,9 @@ const wikiData = {
             <a href="https://en.wikipedia.org/wiki/Geri_and_Freki" target="_blank" rel="noopener noreferrer" data-preview="https://upload.wikimedia.org/wikipedia/commons/3/31/Odin%2C_Sleipnir%2C_Geri%2C_Freki%2C_Huginn_and_Muninn_by_Fr%C3%B8lich.jpg" data-caption="Geri and Freki"><b>Geri and Freki</b></a>
             accompany Odin.
             <p>
-            Other traditions lean into guardianship or fear—from the Roman she-wolf
+            Other traditions lean into guardianship or fear from the Roman she-wolf
             <a href="https://en.wikipedia.org/wiki/Capitoline_Wolf" target="_blank" rel="noopener noreferrer" data-preview="https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Lupa_Capitolina%2C_Rome.jpg/1280px-Lupa_Capitolina%2C_Rome.jpg" data-caption="Capitoline Wolf (Lupa)"><b>Lupa</b></a>
-            who raised Romulus and Remus, to European <b>werewolf</b> legends and Indigenous North American views of the wolf as a symbol of pack loyalty and kin.
+            who raised Romulus and Remus, to European werewolf legends and Indigenous North American views of the wolf as a symbol of pack loyalty and kin.
             </p>
 
 
@@ -155,7 +155,20 @@ const wikiData = {
         },
         games: {
             title: "Games and entertainment",
-            content: `<p>Wolf games placeholder</p>`
+            content: `
+            <p>
+                In video games, wolves often stand for loyalty, transformation, or raw instinct.
+                In <a href="https://en.wikipedia.org/wiki/The_Legend_of_Zelda:_Twilight_Princess" target="_blank" rel="noopener noreferrer" data-preview="https://static.wikia.nocookie.net/zelda_gamepedia_en/images/a/a4/TPHD_Wolf_Link_and_Midna_Artwork.png/revision/latest?cb=20160130084536" data-caption="Wolf Link (Twilight Princess)">The Legend of Zelda: Twilight Princess</a>,
+                the hero himself is cursed into the form of Wolf Link using heightened senses to navigate the Twilight Realm.
+                In <a href="https://en.wikipedia.org/wiki/Elden_Ring" target="_blank" rel="noopener noreferrer" data-preview="https://static.wikia.nocookie.net/eldenring/images/7/7f/ER_NPC_Closeup_Blaidd.png/revision/latest?cb=20230710220055" data-caption="Blaidd the Half-Wolf (Elden Ring)">Elden Ring</a>,
+                Blaidd the Half-Wolf plays the role of a fiercely loyal knight and guardian one of the most memorable allies in the game.
+            </p>
+            <p>
+                On the other side, <a href="https://en.wikipedia.org/wiki/League_of_Legends" target="_blank" rel="noopener noreferrer" data-preview="https://ddragon.leagueoflegends.com/cdn/img/champion/splash/Warwick_0.jpg" data-caption="Warwick (League of Legends)">Warwick</a>
+                in <i>League of Legends</i> represents the relentless beast archetype: a genetically altered hunter driven by bloodlust and instinct rather than honor or pack loyalty.
+            </p>
+                        
+            `
         }
     }
 };
