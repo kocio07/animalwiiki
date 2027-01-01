@@ -108,6 +108,8 @@ const wikiData = {
             Kitsune aesthetics are super common in multiplayer games. For example in League of Legends Ahri has wonderful 
             <a href="https://www.youtube.com/watch?v=bQFrqlRnIo8" target="_blank" rel="noopener noreferrer" data-preview="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Frare-gallery.com%2Fuploads%2Fposts%2F344055-Ahri-Spirit-Blossom-League-of-Legends-LoL-Video-Game.jpg&f=1&nofb=1&ipt=0d3f8b949df08dad7006cf2a1184117e57f47791dd5441de0da79757f59eb8d0&ipo=images" data-caption=" Spirit Blossom Ahri"> Spirit Blossom skin</a>
             or in Valorant there is <a href="https://www.youtube.com/watch?v=X8xPflA9qks" target="_blank" rel="noopener noreferrer" data-preview="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fgameriv.com%2Fwp-content%2Fuploads%2F2026%2F01%2FVALORANT-Ayakashi-Skin-Bundle.jpg&f=1&nofb=1&ipt=2b5e8ecf717378b81137f6a8b3cb063571cc7d0b1c4ff06ee3009cf3eb1395b1&ipo=images" data-caption=" Ayakashi Collection">Ayakashi collection </a>
+            Of course I couldn't skip Pokemon especially <a href="https://pokemondb.net/pokedex/vulpix" target="_blank" rel="noopener noreferrer" data-preview="https://img.pokemondb.net/artwork/avif/vulpix.avif" data-caption="Vulpix">Vulpix</a> and <a href="https://pokemondb.net/pokedex/ninetales" target="_blank" rel="noopener noreferrer" data-preview="https://img.pokemondb.net/artwork/avif/ninetales.avif" data-caption="Ninetales">Ninetales</a> which are based on foxes and kitsune.
+           
             `
         }
     },
